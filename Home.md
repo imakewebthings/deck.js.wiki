@@ -45,3 +45,5 @@ Have a your own transition theme you want to share? Make a github repo and share
 
 [t1]:https://github.com/DamonOehlman/deckem
 [t2]:https://github.com/ulf/markdown2deckjs
+
+[demo]:http://imakewebthings.github.com/deck.js/
