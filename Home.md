@@ -2,21 +2,15 @@ Themes, extensions & tools available to work with your deck.js presentations.
 
 ## Visual Themes
 
-### Core Visual Themes
+The deck.js has the following visual styles included: Swiss, Neon, and web 2.0. These are visible in the [demo][demo].
 
-* Swiss
-* Neon
-* web 2.0
-
-### Other Repositories
+Have a visual theme you want to share? Make a github repo and share it here.
 
 ## Transition Themes
 
-* Fade
-* Vertical Slide
-* Horizontal Slide
+The deck.js has the following transition styles included: Fade, Vertical Slide, and Horizontal Slide. These are visible in the [demo][demo].
 
-### Other Repositories
+Have a your own transition theme you want to share? Make a github repo and share it here.
 
 ## Extensions
 
