@@ -13,4 +13,4 @@ If you have an extension, theme, or project related to or using deck.js, please 
 - [markdown2deckjs](https://github.com/ulf/markdown2deckjs) by [ulf](https://github.com/ulf): Write your slides in Markdown and convert them into a full working deck.
 - [deck.gotonumkey.js](https://github.com/KingHenne/deck.gotonumkey.js) by [KingHenne](https://github.com/KingHenne): A small extension that lets you jump to any slide by pressing the corresponding number key(s). 
 
-[e1]: https://github.com/iros/deck.js-codemirrorå
+[e1]: https://github.com/iros/deck.js-codemirror
