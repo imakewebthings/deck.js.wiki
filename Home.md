@@ -1,10 +1,10 @@
+Themes, extensions & tools available to work with your deck.js presentations.
+
 ## Visual Themes
 
 ## Transition Themes
 
 ## Extensions
-
-If you have an extension, theme, or project related to or using deck.js, please send me a link and I'll add it to this list.
 
 - [deck.js-codemirror][e1] by [iros][g1]: Integrates [codemirror][l1] into deck.js, giving you editable, executable, syntax highlighted code snippets right inside your slides.
 - [deck.remote.js][e2] by [seppo0010][g2]: Uses node.js to give speakers a remote view to control slides, keep notes, and preview previous+next slides.
