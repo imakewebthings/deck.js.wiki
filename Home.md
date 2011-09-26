@@ -15,7 +15,7 @@ Have a your own transition theme you want to share? Make a github repo and share
 ## Extensions
 
 * [deck.js-codemirror][e1] by [iros][g1]: Integrates [codemirror][l1] into deck.js, giving you editable, executable, syntax highlighted code snippets right inside your slides.
-* [deck.remote.js][e2] by [seppo0010][g2]: Uses node.js to give speakers a remote view to control slides, keep notes, and preview previous+next slides.
+* [deck.remote.js][e2] by [seppo0010][g2]: Uses node.js to give speakers a remote view to control slides, have a stopwatch, keep notes, and preview next slide.
 * [deckjs-remote][e3] by [chrisjaure][g3]: Control your deck remotely through a node.js service. Presenters can use the [publicly available service][e3.1] or host it themselves.
 * [deck.gotonumkey.js][e4] by [KingHenne][g4]: A small extension that lets you jump to any slide by pressing the corresponding number key(s). 
 
