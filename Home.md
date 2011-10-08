@@ -18,11 +18,12 @@ Have a your own transition theme you want to share? Make a github repo and share
 * [deck.remote.js][e2] by [seppo0010][g2]: Uses node.js to give speakers a remote view to control slides, have a stopwatch, keep notes, and preview next slide.
 * [deckjs-remote][e3] by [chrisjaure][g3]: Control your deck remotely through a node.js service. Presenters can use the [publicly available service][e3.1] or host it themselves.
 * [deck.gotonumkey.js][e4] by [KingHenne][g4]: A small extension that lets you jump to any slide by pressing the corresponding number key(s). 
+* [CoderDeck][e5] by [Cykod][g5]: An Deck.js extension and packaging script that uses CoderMirror2 to create interactive live-coding presentations for the web. [Sample Deck][l3].
 
 ## Tools
 
-* [deckem][t1] by [DamonOehlman][g5]: [Jade][l2] templating for deck.js.
-* [markdown2deckjs][t2] by [ulf][g6]: Write your slides in Markdown and convert them into a full working deck.
+* [deckem][t1] by [DamonOehlman][g6]: [Jade][l2] templating for deck.js.
+* [markdown2deckjs][t2] by [ulf][g7]: Write your slides in Markdown and convert them into a full working deck.
 
 
 
@@ -32,16 +33,19 @@ Have a your own transition theme you want to share? Make a github repo and share
 [e3]:https://github.com/chrisjaure/deckjs-remote
 [e3.1]:http://deckjs-remote.no.de
 [e4]:https://github.com/KingHenne/deck.gotonumkey.js
+[e5]:http://github.com/cykod/CoderDeck
 
 [g1]:https://github.com/iros
 [g2]:https://github.com/seppo0010
 [g3]:https://github.com/chrisjaure
 [g4]:https://github.com/KingHenne
-[g5]:https://github.com/DamonOehlman
-[g6]:https://github.com/ulf
+[g5]:https://github.com/cykod
+[g6]:https://github.com/DamonOehlman
+[g7]:https://github.com/ulf
 
 [l1]:http://codemirror.net/
 [l2]:http://jade-lang.com/
+[l3]:http://cykod.github.com/CoderDeck
 
 [t1]:https://github.com/DamonOehlman/deckem
 [t2]:https://github.com/ulf/markdown2deckjs
