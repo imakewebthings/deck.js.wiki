@@ -19,7 +19,7 @@ Have a your own transition theme you want to share? Make a github repo and share
 * [deckjs-remote][e3] by [chrisjaure][g3]: Control your deck remotely through a node.js service. Presenters can use the [publicly available service][e3.1] or host it themselves.
 * [deck.gotonumkey.js][e4] by [KingHenne][g4]: A small extension that lets you jump to any slide by pressing the corresponding number key(s). 
 * [CoderDeck][e5] by [cykod][g5]: A deck.js extension and packaging script that uses CoderMirror2 to create interactive live-coding presentations for the web. [Sample Deck][l3].
-* [deck.events.js][e6] by [mikeharris100][g8] (Original Gist by [imakewebthings][g9], inspired by [teddziuba][g10]): A simple extension to trigger events when a slide becomes the current, previous or next slide.
+* [deck.events.js][e6] by [mikeharris100][g8] (Original [Gist][l4] by [imakewebthings][g9], inspired by [teddziuba][g10]): A simple extension to trigger events when a slide becomes the current, previous or next slide.
 
 ## Tools
 
@@ -51,6 +51,7 @@ Have a your own transition theme you want to share? Make a github repo and share
 [l1]:http://codemirror.net/
 [l2]:http://jade-lang.com/
 [l3]:http://cykod.github.com/CoderDeck
+[l4]:https://gist.github.com/1216527
 
 [t1]:https://github.com/DamonOehlman/deckem
 [t2]:https://github.com/ulf/markdown2deckjs
