@@ -20,6 +20,7 @@ Have a your own transition theme you want to share? Make a github repo and share
 * [deck.gotonumkey.js][e4] by [KingHenne][g4]: A small extension that lets you jump to any slide by pressing the corresponding number key(s). 
 * [CoderDeck][e5] by [cykod][g5]: A deck.js extension and packaging script that uses CoderMirror2 to create interactive live-coding presentations for the web. [Sample Deck][l3].
 * [deck.events.js][e6] by [mikeharris100][g8] (Original [Gist][l4] by [imakewebthings][g9], inspired by [teddziuba][g10]): A simple extension to trigger events when a slide becomes the current, previous or next slide.
+* [deck.js-markdown][e7] by [tmbrggmn][g11]: A deck.js extension that adds support for Markdown syntax in slide contents. 
 
 ## Tools
 
@@ -36,6 +37,7 @@ Have a your own transition theme you want to share? Make a github repo and share
 [e4]:https://github.com/KingHenne/deck.gotonumkey.js
 [e5]:http://github.com/cykod/CoderDeck
 [e6]:https://github.com/mikeharris100/deck.events.js
+[e7]:https://github.com/tmbrggmn/deck.js-markdown
 
 [g1]:https://github.com/iros
 [g2]:https://github.com/seppo0010
@@ -47,6 +49,7 @@ Have a your own transition theme you want to share? Make a github repo and share
 [g8]:https://github.com/mikeharris100
 [g9]:https://github.com/imakewebthings
 [g10]:https://github.com/teddziuba
+[g11]:https://github.com/tmbrggmn
 
 [l1]:http://codemirror.net/
 [l2]:http://jade-lang.com/
