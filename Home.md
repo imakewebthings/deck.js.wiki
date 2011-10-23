@@ -26,6 +26,7 @@ Have a your own transition theme you want to share? Make a github repo and share
 
 * [deckem][t1] by [DamonOehlman][g6]: [Jade][l2] templating for deck.js.
 * [markdown2deckjs][t2] by [ulf][g7]: Write your slides in Markdown and convert them into a full working deck.
+* [deck.js Slide Show (S9) Pack][t3]: Write your slides in Markdown or Textile and use the Slide Show (S9) Ruby gem to generate your deck.
 
 
 
@@ -58,5 +59,6 @@ Have a your own transition theme you want to share? Make a github repo and share
 
 [t1]:https://github.com/DamonOehlman/deckem
 [t2]:https://github.com/ulf/markdown2deckjs
+[t3]:https://github.com/geraldb/slideshow-deck.js
 
 [demo]:http://imakewebthings.github.com/deck.js/
