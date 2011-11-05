@@ -40,6 +40,7 @@ Have a your own transition theme you want to share? Make a github repo and share
 [e5]:http://github.com/cykod/CoderDeck
 [e6]:https://github.com/mikeharris100/deck.events.js
 [e7]:https://github.com/tmbrggmn/deck.js-markdown
+[e8]:https://github.com/barraq/deck.ext.js
 
 [g1]:https://github.com/iros
 [g2]:https://github.com/seppo0010
@@ -52,6 +53,7 @@ Have a your own transition theme you want to share? Make a github repo and share
 [g9]:https://github.com/imakewebthings
 [g10]:https://github.com/teddziuba
 [g11]:https://github.com/tmbrggmn
+[g12]:https://github.com/barraq
 
 [l1]:http://codemirror.net/
 [l2]:http://jade-lang.com/
