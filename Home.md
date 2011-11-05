@@ -21,6 +21,7 @@ Have a your own transition theme you want to share? Make a github repo and share
 * [CoderDeck][e5] by [cykod][g5]: A deck.js extension and packaging script that uses CoderMirror2 to create interactive live-coding presentations for the web. [Sample Deck][l3].
 * [deck.events.js][e6] by [mikeharris100][g8] (Original [Gist][l4] by [imakewebthings][g9], inspired by [teddziuba][g10]): A simple extension to trigger events when a slide becomes the current, previous or next slide.
 * [deck.js-markdown][e7] by [tmbrggmn][g11]: A deck.js extension that adds support for Markdown syntax in slide contents. 
+* [deck.ext.js][e8] by [barraq][g12]: A set of extensions (e.g deck.toc.js), themes (e.g beamer) and use cases for Deck.js
 
 ## Tools
 
