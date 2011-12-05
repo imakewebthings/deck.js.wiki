@@ -10,7 +10,7 @@ Have a visual theme you want to share? Make a github repo and share it here.
 
 The deck.js package has the following transition styles included: Fade, Vertical Slide, and Horizontal Slide. These are visible in the [demo][demo].
 
-Have a your own transition theme you want to share? Make a github repo and share it here.
+* [deck.js-transition-cube][tt1] by [mikeharris100][g8]: A 3D rotating cube transition.
 
 ## Extensions
 
@@ -33,6 +33,8 @@ Have a your own transition theme you want to share? Make a github repo and share
 
 
 
+
+[tt1]:https://github.com/mikeharris100/deck.js-transition-cube
 
 [e1]:https://github.com/iros/deck.js-codemirror
 [e2]:https://github.com/seppo0010/deck.remote.js
