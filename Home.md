@@ -22,7 +22,8 @@ Have a your own transition theme you want to share? Make a github repo and share
 * [deck.events.js][e6] by [mikeharris100][g8] (Original [Gist][l4] by [imakewebthings][g9], inspired by [teddziuba][g10]): A simple extension to trigger events when a slide becomes the current, previous or next slide.
 * [deck.js-markdown][e7] by [tmbrggmn][g11]: A deck.js extension that adds support for Markdown syntax in slide contents. 
 * [deck.ext.js][e8] by [barraq][g12]: A set of extensions (e.g deck.toc.js, deck.asvg.js), themes (e.g beamer) and use cases for Deck.js. The deck.toc.js provides a support for managing and displaying TOC information. The deck.asvg.js allows to include animated SVG based schema to the slides.
-* [deck.console-notes.js][e9] by [mikeharris100][g8]: A very simple extension for logging presenter notes to the console. 
+* [deck.console-notes.js][e9] by [mikeharris100][g8]: A very simple extension for logging presenter notes to the console.
+* [deck.pointer.js][e10] by [mikeharris100][g8]: An extension to display a "laser" pointer (just a small trail of red dots which follows the mouse). Actually quite useful!
 
 ## Tools
 
@@ -43,6 +44,7 @@ Have a your own transition theme you want to share? Make a github repo and share
 [e7]:https://github.com/tmbrggmn/deck.js-markdown
 [e8]:https://github.com/barraq/deck.ext.js
 [e9]:https://github.com/mikeharris100/deck.console-notes.js
+[e10]:https://github.com/mikeharris100/deck.pointer.js
 
 [g1]:https://github.com/iros
 [g2]:https://github.com/seppo0010
