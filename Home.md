@@ -30,7 +30,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 * [deckem][t1] by [DamonOehlman][g6]: [Jade][l2] templating for deck.js.
 * [markdown2deckjs][t2] by [ulf][g7]: Write your slides in Markdown and convert them into a full working deck.
 * [deck.js Slide Show (S9) Pack][t3]: Write your slides in Markdown or Textile and use the Slide Show (S9) Ruby gem to generate your deck.
-
+* [deckpad][t4] by [calvinmetcalf][g13]: write your slides in what ever language you want and deploy them with [docpad][l5].
 
 
 
@@ -60,14 +60,16 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [g10]:https://github.com/teddziuba
 [g11]:https://github.com/tmbrggmn
 [g12]:https://github.com/barraq
+[g13]:https://github.com/calvinmetcalf
 
 [l1]:http://codemirror.net/
 [l2]:http://jade-lang.com/
 [l3]:http://cykod.github.com/CoderDeck
 [l4]:https://gist.github.com/1216527
+[l5]:https://github.com/balupton/docpad
 
 [t1]:https://github.com/DamonOehlman/deckem
 [t2]:https://github.com/ulf/markdown2deckjs
 [t3]:https://github.com/geraldb/slideshow-deck.js
-
+[t4]:https://github.com/calvinmetcalf/deckpad
 [demo]:http://imakewebthings.github.com/deck.js/
