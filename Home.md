@@ -25,7 +25,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
   - A set of extensions:
       - `Deck.toc.js` provides a support for managing and displaying TOC information,
       - `Deck.asvg.js` allows to include animated SVG based schema to the slides,
-      - `Deck.clone.js` allows to clone any Deck presentation (the master) into another popup window (the clones). Cloned deck will follow the same navigation as the master. This extension is useful when used with the `Deck.notes.js` which allows to toggle speaker notes view: the master deck will display the slides while the cloned deck will display the speaker notes.
+      - `Deck.clone.js` allows to clone any Deck presentation (the master) into any other popup windows (the clones). Cloned deck windows will follow the same navigation as the master. This extension is useful when used with the `Deck.notes.js` which allows to toggle speaker notes view: the master deck will display the slides while the cloned deck will display the speaker notes.
       - `Deck.notes.js` allows to toggle speaker notes view. Notes are added per slide using a simple div with the "notes" class.
   - themes:
       - A beamer like theme
