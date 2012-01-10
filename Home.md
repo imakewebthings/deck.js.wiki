@@ -21,11 +21,16 @@ The deck.js package has the following transition styles included: Fade, Vertical
 * [CoderDeck][e5] by [cykod][g5]: A deck.js extension and packaging script that uses CoderMirror2 to create interactive live-coding presentations for the web. [Sample Deck][l3].
 * [deck.events.js][e6] by [mikeharris100][g8] (Original [Gist][l4] by [imakewebthings][g9], inspired by [teddziuba][g10]): A simple extension to trigger events when a slide becomes the current, previous or next slide.
 * [deck.js-markdown][e7] by [tmbrggmn][g11]: A deck.js extension that adds support for Markdown syntax in slide contents. 
-* [deck.ext.js][e8] by [barraq][g12]: A set of extensions, themes and use cases for Deck.js:
-  - Deck.toc.js provides a support for managing and displaying TOC information,
-  - Deck.asvg.js allows to include animated SVG based schema to the slides.
-  - Deck.clone.js allows to clone any Deck presentation (the master) into another popup window (the clones). Cloned deck will follow the same navigation as the master. This extension is useful when used with the `Deck.notes.js` which allows to toggle speaker notes view: the master deck will display the slides while the cloned deck will display the speaker notes.
-  - Deck.notes.js allows to toggle speaker notes view. Notes are added per slide using a simple div with the "notes" class.
+* [deck.ext.js][e8] by [barraq][g12] provides: 
+  - A set of extensions:
+      - `Deck.toc.js` provides a support for managing and displaying TOC information,
+      - `Deck.asvg.js` allows to include animated SVG based schema to the slides,
+      - `Deck.clone.js` allows to clone any Deck presentation (the master) into another popup window (the clones). Cloned deck will follow the same navigation as the master. This extension is useful when used with the `Deck.notes.js` which allows to toggle speaker notes view: the master deck will display the slides while the cloned deck will display the speaker notes.
+      - `Deck.notes.js` allows to toggle speaker notes view. Notes are added per slide using a simple div with the "notes" class.
+  - themes:
+      - A beamer like theme
+  - and use cases for Deck.js
+
 * [deck.console-notes.js][e9] by [mikeharris100][g8]: A very simple extension for logging presenter notes to the console.
 * [deck.pointer.js][e10] by [mikeharris100][g8]: An extension to display a "laser" pointer (just a small trail of red dots which follows the mouse).
 
