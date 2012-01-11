@@ -33,7 +33,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 
 * [deck.console-notes.js][e9] by [mikeharris100][g8]: A very simple extension for logging presenter notes to the console.
 * [deck.pointer.js][e10] by [mikeharris100][g8]: An extension to display a "laser" pointer (just a small trail of red dots which follows the mouse).
-
+* [deck.presenterview.js][e11] by [stvnwrgs][g14] : A super easy to use presentation view, with notes and the next slide.
 
 ## Tools
 
@@ -57,7 +57,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [e8]:https://github.com/barraq/deck.ext.js
 [e9]:https://github.com/mikeharris100/deck.console-notes.js
 [e10]:https://github.com/mikeharris100/deck.pointer.js
-[e11]:https://github.com/stvnwrgs/SplitScreenNote
+[e11]:https://github.com/stvnwrgs/presenterview
 
 [g1]:https://github.com/iros
 [g2]:https://github.com/seppo0010
