@@ -35,6 +35,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 * [deck.pointer.js][e10] by [mikeharris100][g8]: An extension to display a "laser" pointer (just a small trail of red dots which follows the mouse).
 * [deck.presenterview.js][e11] by [stvnwrgs][g14] : A super easy to use presentation view, with notes and the next slide.
 * [deck.blank.js][e12] by [mikek70][g16]: A simple extension to blank/unblank the current slide by pressing 'b', to draw the attention back to the presenter
+* [deck.search.js][e13] by [markahon][g17]: A search extension for simple text search from slides or search by slide number.
 ## Tools
 
 * [deckem][t1] by [DamonOehlman][g6]: [Jade][l2] templating for deck.js.
@@ -60,6 +61,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [e10]:https://github.com/mikeharris100/deck.pointer.js
 [e11]:https://github.com/stvnwrgs/presenterview
 [e12]:https://github.com/mikek70/deck.js-blank
+[e12]:https://github.com/markahon/deck.search.js
 
 [g1]:https://github.com/iros
 [g2]:https://github.com/seppo0010
@@ -77,6 +79,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [g14]:https://github.com/stvnwrgs
 [g15]:https://github.com/houqp
 [g16]:https://github.com/mikek70
+[g17]:https://github.com/markahon
 
 [l1]:http://codemirror.net/
 [l2]:http://jade-lang.com/
