@@ -44,7 +44,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 * [deckpad][t4] by [calvinmetcalf][g13]: write your slides in what ever language you want and deploy them with [docpad][l5].
 * [asciidoc-deckjs][t5] by [houqp][g15]: Write your slides in Asciidoc with extra support for code highlighting.
 * [deck.rb][t6]: Write slides in Markdown and see your slideshow at http://localhost:4333. Supports relative images, multiple files, and showoff-style slide break directives.
-
+* [remote-impress][t7]: Remote Impress.js and Deck.js presentation controller. Allows to use phone for switching slides.
 
 [tt1]:https://github.com/mikeharris100/deck.js-transition-cube
 
@@ -93,5 +93,6 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [t4]:https://github.com/calvinmetcalf/deckpad
 [t5]:https://github.com/houqp/asciidoc-deckjs
 [t6]:https://github.com/alexch/deck.rb
+[t7]:https://github.com/edjafarov/remote-impress
 
 [demo]:http://imakewebthings.github.com/deck.js/
