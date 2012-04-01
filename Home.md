@@ -4,7 +4,9 @@ Themes, extensions & tools available to work with your deck.js presentations.
 
 The deck.js package has the following visual styles included: Swiss, Neon, and web 2.0. These are visible in the [demo][demo].
 
-Have a visual theme you want to share? Make a github repo and share it here.
+Have a visual theme you want to share? Make a GitHub repo and share it here.
+
+* [mnml][vt1] by [duijf][g18]: Simple, monochrome theme with a clean look.
 
 ## Transition Themes
 
@@ -46,6 +48,8 @@ The deck.js package has the following transition styles included: Fade, Vertical
 * [deck.rb][t6]: Write slides in Markdown and see your slideshow at http://localhost:4333. Supports relative images, multiple files, and showoff-style slide break directives.
 * [remote-impress][t7]: Remote Impress.js and Deck.js presentation controller. Allows to use phone for switching slides.
 
+[vt1]:https://github.com/duijf/mnml
+
 [tt1]:https://github.com/mikeharris100/deck.js-transition-cube
 
 [e1]:https://github.com/iros/deck.js-codemirror
@@ -80,6 +84,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [g15]:https://github.com/houqp
 [g16]:https://github.com/mikek70
 [g17]:https://github.com/markahon
+[g18]:https://github.com/duijf
 
 [l1]:http://codemirror.net/
 [l2]:http://jade-lang.com/
