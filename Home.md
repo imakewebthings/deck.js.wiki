@@ -39,6 +39,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 * [deck.blank.js][e12] by [mikek70][g16]: A simple extension to blank/unblank the current slide by pressing 'b', to draw the attention back to the presenter
 * [deck.search.js][e13] by [markahon][g17]: A search extension: Simple text search from slides or search by slide number.
 * [deck.automatic.js][e14] by [rchampourlier][g19]: A deck.js extension that enables playing the slides automatically.
+* [deck.scroll.js][e15] by [carpeliam][g20]: Adds the ability to navigate through slides by means of scrolling the page.
  
 ## Tools
 
@@ -70,6 +71,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [e12]:https://github.com/mikek70/deck.js-blank
 [e13]:https://github.com/markahon/deck.search.js
 [e14]:https://github.com/rchampourlier/deck.automatic.js
+[e15]:https://github.com/carpeliam/deck.scroll.js
 
 [g1]:https://github.com/iros
 [g2]:https://github.com/seppo0010
@@ -90,6 +92,8 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [g17]:https://github.com/markahon
 [g18]:https://github.com/duijf
 [g19]:https://github.com/rchampourlier
+[g20]:https://github.com/carpeliam
+
 
 [l1]:http://codemirror.net/
 [l2]:http://jade-lang.com/
