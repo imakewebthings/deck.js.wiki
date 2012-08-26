@@ -37,6 +37,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 * [deck.pointer.js][e10] by [mikeharris100][g8]: An extension to display a "laser" pointer (just a small trail of red dots which follows the mouse).
 * [deck.presenterview.js][e11] by [stvnwrgs][g14] : A super easy to use presentation view, with notes and the next slide.
 * [deck.blank.js][e12] by [mikek70][g16]: A simple extension to blank/unblank the current slide by pressing 'b', to draw the attention back to the presenter
+* [deck.blank.js][e17] by [knittl][g22]: Allows to show black or white shims at the press of a button, which users are familiar with from other popular presentation software.
 * [deck.search.js][e13] by [markahon][g17]: A search extension: Simple text search from slides or search by slide number.
 * [deck.automatic.js][e14] by [rchampourlier][g19]: A deck.js extension that enables playing the slides automatically.
 * [deck.scroll.js][e15] by [carpeliam][g20]: Adds the ability to navigate through slides by means of scrolling the page.
@@ -74,6 +75,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [e14]:https://github.com/rchampourlier/deck.automatic.js
 [e15]:https://github.com/carpeliam/deck.scroll.js
 [e16]:https://github.com/grayside/deck.zoom.js
+[e17]:http://github.com/knittl/deck.blank.js
 
 [g1]:https://github.com/iros
 [g2]:https://github.com/seppo0010
@@ -96,6 +98,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [g19]:https://github.com/rchampourlier
 [g20]:https://github.com/carpeliam
 [g21]:https://github.com/grayside
+[g22]:http://github.com/knittl
 
 [l1]:http://codemirror.net/
 [l2]:http://jade-lang.com/
