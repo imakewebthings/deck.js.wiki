@@ -42,6 +42,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 * [deck.automatic.js][e14] by [rchampourlier][g19]: A deck.js extension that enables playing the slides automatically.
 * [deck.scroll.js][e15] by [carpeliam][g20]: Adds the ability to navigate through slides by means of scrolling the page.
 * [deck.zoom.js][e16] by [grayside][g21]: Go to the first slide with "Home", the last slide with "End", mark a slide with "b", and return to it with "r".
+* [deck.annotate.js][e18] by [nemec][g23]: Allow live annotation of slides using multiple shapes, colors, and sizes.
  
 ## Tools
 
@@ -76,6 +77,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [e15]:https://github.com/carpeliam/deck.scroll.js
 [e16]:https://github.com/grayside/deck.zoom.js
 [e17]:http://github.com/knittl/deck.blank.js
+[e18]:https://github.com/nemec/deck.annotate.js
 
 [g1]:https://github.com/iros
 [g2]:https://github.com/seppo0010
@@ -99,6 +101,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [g20]:https://github.com/carpeliam
 [g21]:https://github.com/grayside
 [g22]:http://github.com/knittl
+[g23]:https://github.com/nemec
 
 [l1]:http://codemirror.net/
 [l2]:http://jade-lang.com/
