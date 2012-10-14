@@ -43,6 +43,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 * [deck.scroll.js][e15] by [carpeliam][g20]: Adds the ability to navigate through slides by means of scrolling the page.
 * [deck.zoom.js][e16] by [grayside][g21]: Go to the first slide with "Home", the last slide with "End", mark a slide with "b", and return to it with "r".
 * [deck.annotate.js][e18] by [nemec][g23]: Allow live annotation of slides using multiple shapes, colors, and sizes.
+* [deck.lazyload.js][e19] by [nemec][g23]: Load deck.js slides lazily using ajax.
  
 ## Tools
 
@@ -78,6 +79,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [e16]:https://github.com/grayside/deck.zoom.js
 [e17]:http://github.com/knittl/deck.blank.js
 [e18]:https://github.com/nemec/deck.annotate.js
+[e19]:https://github.com/nemec/deck.lazyload.js
 
 [g1]:https://github.com/iros
 [g2]:https://github.com/seppo0010
