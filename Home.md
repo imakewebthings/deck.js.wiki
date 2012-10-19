@@ -7,6 +7,7 @@ The deck.js package has the following visual styles included: Swiss, Neon, and w
 Have a visual theme you want to share? Make a GitHub repo and share it here.
 
 * [mnml][vt1] by [duijf][g18]: Simple, monochrome theme with a clean look.
+* [mozilla][vt2] by [groovecoder][g24]: A theme based on Mozilla's Sandstone styleguide
 
 ## Transition Themes
 
@@ -44,6 +45,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 * [deck.zoom.js][e16] by [grayside][g21]: Go to the first slide with "Home", the last slide with "End", mark a slide with "b", and return to it with "r".
 * [deck.annotate.js][e18] by [nemec][g23]: Allow live annotation of slides using multiple shapes, colors, and sizes.
 * [deck.lazyload.js][e19] by [nemec][g23]: Load deck.js slides lazily using ajax. Consequently, lets slides be separated into individual .html files.
+* [deckjs-iframes][e20] by [groovecoder][g24]: Deferred and dynamic loading of iframe elements to optimize decks with iframes
  
 ## Tools
 
@@ -57,6 +59,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 * [keydown][t8]: Another Ruby gem to write slides in Markdown (Slidedown- and Showoff-style) and generate a single-file HTML presentation. Has solid defaults, uses Codemirror and allows for custom CSS, JS, and any deck.js themes.
 
 [vt1]:https://github.com/duijf/mnml
+[vt2]:https://github.com/groovecoder/deckjs-theme-mozilla
 
 [tt1]:https://github.com/mikeharris100/deck.js-transition-cube
 
@@ -80,6 +83,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [e17]:http://github.com/knittl/deck.blank.js
 [e18]:https://github.com/nemec/deck.annotate.js
 [e19]:https://github.com/nemec/deck.lazyload.js
+[e20]:https://github.com/groovecoder/deckjs-iframes
 
 [g1]:https://github.com/iros
 [g2]:https://github.com/seppo0010
@@ -104,6 +108,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [g21]:https://github.com/grayside
 [g22]:http://github.com/knittl
 [g23]:https://github.com/nemec
+[g24]:https://github.com/groovecoder
 
 [l1]:http://codemirror.net/
 [l2]:http://jade-lang.com/
