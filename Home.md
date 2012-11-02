@@ -46,6 +46,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 * [deck.annotate.js][e18] by [nemec][g23]: Allow live annotation of slides using multiple shapes, colors, and sizes.
 * [deck.lazyload.js][e19] by [nemec][g23]: Load deck.js slides lazily using ajax. Consequently, lets slides be separated into individual .html files.
 * [deckjs-iframes][e20] by [groovecoder][g24]: Deferred and dynamic loading of iframe elements to optimize decks with iframes
+* [deck.split.js][e21] by [houqp][g15]: Split long slides into multiple small slides with the same title.
  
 ## Tools
 
@@ -84,6 +85,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [e18]:https://github.com/nemec/deck.annotate.js
 [e19]:https://github.com/nemec/deck.lazyload.js
 [e20]:https://github.com/groovecoder/deckjs-iframes
+[e21]:https://github.com/houqp/deck.split.js
 
 [g1]:https://github.com/iros
 [g2]:https://github.com/seppo0010
