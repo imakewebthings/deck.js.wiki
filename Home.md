@@ -60,6 +60,9 @@ The deck.js package has the following transition styles included: Fade, Vertical
 * [keydown][t8]: Another Ruby gem to write slides in Markdown (Slidedown- and Showoff-style) and generate a single-file HTML presentation. Has solid defaults, uses Codemirror and allows for custom CSS, JS, and any deck.js themes.
 * [Slidify][t9]: An R package to create, customize and publish reproducible HTML5 slides from markdown. Slidify supports multiple slide frameworks including deck.js, shower, google-io2012, html5slides, showoff etc.
 
+## Platforms based on deck.js
+* [SlideWiki][t10]: A platform to create online presentations collaboratively.
+
 [vt1]:https://github.com/duijf/mnml
 [vt2]:https://github.com/groovecoder/deckjs-theme-mozilla
 
@@ -127,6 +130,6 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [t6]:https://github.com/alexch/deck.rb
 [t7]:https://github.com/edjafarov/remote-impress
 [t8]:https://github.com/infews/keydown
-[t9]:http:www.slidify.org
-
+[t9]:http://www.slidify.org
+[t10]:http://www.slidewiki.aksw.org
 [demo]:http://imakewebthings.github.com/deck.js/
