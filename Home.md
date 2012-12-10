@@ -131,5 +131,5 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [t7]:https://github.com/edjafarov/remote-impress
 [t8]:https://github.com/infews/keydown
 [t9]:http://www.slidify.org
-[t10]:http://www.slidewiki.aksw.org
+[t10]:http://slidewiki.aksw.org
 [demo]:http://imakewebthings.github.com/deck.js/
