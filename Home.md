@@ -52,10 +52,13 @@ The deck.js package has the following transition styles included: Fade, Vertical
 
 These are described [on his home page][l6].
 
-* deck.fit.js : maintain slide size despite changes in viewport size
-* deck.anim.js : neat way to create slides 
-* deck.simplemath.js : latex in slides
-
+* deck.fit.js: maintain slide size despite changes in viewport size
+* deck.anim.js: neat way to create slides 
+* deck.simplemath.js: latex in slides
+* deck.events.js: bind functions to slide events
+* deck.svg.js: load svg with options
+* deck.step.js: use up and down keys to navigate past subslides to the next main slide
+* deck.clone.js: clone display to another browser
  
 ## Tools
 
