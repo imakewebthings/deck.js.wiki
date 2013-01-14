@@ -47,6 +47,15 @@ The deck.js package has the following transition styles included: Fade, Vertical
 * [deck.lazyload.js][e19] by [nemec][g23]: Load deck.js slides lazily using ajax. Consequently, lets slides be separated into individual .html files.
 * [deckjs-iframes][e20] by [groovecoder][g24]: Deferred and dynamic loading of iframe elements to optimize decks with iframes
 * [deck.split.js][e21] by [houqp][g15]: Split long slides into multiple small slides with the same title.
+
+### Extensions suite by Rémi Emonet
+
+These are described [on his home page][l6].
+
+* deck.fit.js : maintain slide size despite changes in viewport size
+* deck.anim.js : neat way to create slides 
+* deck.simplemath.js : latex in slides
+
  
 ## Tools
 
@@ -121,6 +130,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 [l3]:http://cykod.github.com/CoderDeck
 [l4]:https://gist.github.com/1216527
 [l5]:https://github.com/balupton/docpad
+[l6]:http://home.heeere.com/tech-deckjs-ext.html
 
 [t1]:https://github.com/DamonOehlman/deckem
 [t2]:https://github.com/ulf/markdown2deckjs
