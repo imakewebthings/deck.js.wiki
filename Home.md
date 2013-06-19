@@ -141,7 +141,7 @@ These are described [on his home page][l6].
 
 [t1]:https://github.com/DamonOehlman/deckem
 [t2]:https://github.com/ulf/markdown2deckjs
-[t3]:https://github.com/geraldb/slideshow-deck.js
+[t3]:https://github.com/slideshow-s9/slideshow-deck.js
 [t4]:https://github.com/calvinmetcalf/deckpad
 [t5]:https://github.com/houqp/asciidoc-deckjs
 [t6]:https://github.com/alexch/deck.rb
