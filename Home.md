@@ -49,6 +49,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 * [deck.split.js][e21] by [houqp][g15]: Split long slides into multiple small slides with the same title.
 * [deck.onepage.js][e22] by [cyberCode][g25]: Display slideshow as a single page, with slides separated 
 by a horizontal rule.
+* [deck.narrator.js][e23] by [klamping][g26]: Adds the ability to have an audio narration track to your slides. More details in the [blog post about it](http://html5hacks.com/blog/2013/06/17/add-narration-to-your-slide-deck-with-html5-audio/).
 
 ### Extensions suite by Rémi Emonet
 
@@ -105,6 +106,7 @@ These are described [on his home page][l6].
 [e20]:https://github.com/groovecoder/deckjs-iframes
 [e21]:https://github.com/houqp/deck.split.js
 [e22]:https://github.com/cybercode/org-slides
+[e23]:https://github.com/klamping/deck.narrator.js
 
 [g1]:https://github.com/iros
 [g2]:https://github.com/seppo0010
@@ -131,6 +133,7 @@ These are described [on his home page][l6].
 [g23]:https://github.com/nemec
 [g24]:https://github.com/groovecoder
 [g25]:https://github.com/cybercode
+[g26]:https://github.com/klamping
 
 [l1]:http://codemirror.net/
 [l2]:http://jade-lang.com/
