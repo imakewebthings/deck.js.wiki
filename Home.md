@@ -6,7 +6,7 @@ The deck.js package has the following visual styles included: Swiss, Neon, and w
 
 Have a visual theme you want to share? Make a GitHub repo and share it here.
 
-* [mnml][vt1] by [duijf][g18]: Simple, monochrome theme with a clean look.
+* [mnml][vt1] by [duijf][g18]: Simple theme with a tad of class
 * [mozilla][vt2] by [groovecoder][g24]: A theme based on Mozilla's Sandstone styleguide
 
 ## Transition Themes
