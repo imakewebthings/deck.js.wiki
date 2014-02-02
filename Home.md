@@ -57,12 +57,13 @@ by a horizontal rule.
 These are described [on his home page][l6].
 
 * deck.fit.js: maintain slide size despite changes in viewport size
-* deck.anim.js: neat way to create slides 
+* deck.svg.js: robustly load SVG with options (CSS friendly, etc)
+* deck.anim.js: easy way to animate your slides and svg images
+* deck.smartsyntax.js: neat way to create slides
 * deck.simplemath.js: latex in slides
-* deck.events.js: bind functions to slide events
-* deck.svg.js: load svg with options
+* deck.clone.js: clone display to another browser window, to have a presenter view
 * deck.step.js: use up and down keys to navigate past subslides to the next main slide
-* deck.clone.js: clone display to another browser
+* deck.events.js: bind functions to slide events
  
 ## Tools
 
