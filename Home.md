@@ -34,6 +34,23 @@ The deck.js package has the following transition styles included: Fade, Vertical
       - A beamer like theme
   - and use cases for Deck.js
 
+* [deck.js Extensions][e25] by [twitwi][g28]. Descriptions, demos and download bundle [on his home page][l6]. Provides new extensions:
+  - `deck.includedeck`: boilerplate-free presentation files (include this extension only and select a profile)
+  - `deck.progress.js`: improved status extension, allow for fancy progress indicators
+  - `deck.fit.js`: maintain slide size despite changes in viewport size
+  - `deck.svg.js`: robustly load SVG with options (CSS friendly, etc)
+  - `deck.anim.js`: easy way to animate your slides and svg images
+  - `deck.step.js`: use up and down keys to navigate past sub-slides to the next main slide
+  - `deck.smartsyntax.js`: neat way to create slides (going beyond markdown)
+  - `deck.simplemath.js`: latex equations in slides
+  - `deck.clone.js`: clone the display to another browser window, to have a presenter view
+  - `deck.timekeeper.js`: show a timer (presenter view) and records timing (for rehearsal and debriefing)
+  - `deck.metadata.js`: reuse HTML title and metadata within your slides (e.g., title page, footer)
+  - `deck.attribution.js`: easily attribute the sources of your images
+  - `deck.container-styling.js`: easily change the style of the deck container (allow for hiding the status)
+
+
+
 * [deck.console-notes.js][e9] by [mikeharris100][g8]: A very simple extension for logging presenter notes to the console.
 * [deck.pointer.js][e10] by [mikeharris100][g8]: An extension to display a "laser" pointer (just a small trail of red dots which follows the mouse).
 * [deck.presenterview.js][e11] by [stvnwrgs][g14] : A super easy to use presentation view, with notes and the next slide.
@@ -52,19 +69,6 @@ by a horizontal rule.
 * [deck.narrator.js][e23] by [klamping][g26]: Adds the ability to have an audio narration track to your slides. More details in the [blog post about it](http://html5hacks.com/blog/2013/06/17/add-narration-to-your-slide-deck-with-html5-audio/).
 * [deck-jade][e24] by [epower][g27]: a deck.js boilerplate slide set with a bower install file for dependencies.
 
-### Extensions suite by Rémi Emonet
-
-These are described [on his home page][l6].
-
-* deck.fit.js: maintain slide size despite changes in viewport size
-* deck.svg.js: robustly load SVG with options (CSS friendly, etc)
-* deck.anim.js: easy way to animate your slides and svg images
-* deck.smartsyntax.js: neat way to create slides
-* deck.simplemath.js: latex in slides
-* deck.clone.js: clone display to another browser window, to have a presenter view
-* deck.step.js: use up and down keys to navigate past subslides to the next main slide
-* deck.events.js: bind functions to slide events
- 
 ## Tools
 
 * [deckem][t1] by [DamonOehlman][g6]: [Jade][l2] templating for deck.js.
@@ -110,6 +114,7 @@ These are described [on his home page][l6].
 [e22]:https://github.com/cybercode/org-slides
 [e23]:https://github.com/klamping/deck.narrator.js
 [e24]:https://github.com/epower/deck-jade
+[e25]:https://github.com/twitwi/deck.js
 
 [g1]:https://github.com/iros
 [g2]:https://github.com/seppo0010
@@ -138,6 +143,7 @@ These are described [on his home page][l6].
 [g25]:https://github.com/cybercode
 [g26]:https://github.com/klamping
 [g27]:https://github.com/epower
+[g28]:https://github.com/twitwi
 
 [l1]:http://codemirror.net/
 [l2]:http://jade-lang.com/
