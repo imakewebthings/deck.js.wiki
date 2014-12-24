@@ -80,6 +80,7 @@ by a horizontal rule.
 * [remote-impress][t7]: Remote Impress.js and Deck.js presentation controller. Allows to use phone for switching slides.
 * [keydown][t8]: Another Ruby gem to write slides in Markdown (Slidedown- and Showoff-style) and generate a single-file HTML presentation. Has solid defaults, uses Codemirror and allows for custom CSS, JS, and any deck.js themes.
 * [Slidify][t9]: An R package to create, customize and publish reproducible HTML5 slides from markdown. Slidify supports multiple slide frameworks including deck.js, shower, google-io2012, html5slides, showoff etc.
+* [Jekyll & deck.js][t11]: Jekyll skeleton for creating presentations with deck.js. Long feature list includes modern tooling, asset pipeline, remote control, MathJax, and more.
 
 ## Platforms based on deck.js
 * [SlideWiki][t10]: A platform to create online presentations collaboratively.
@@ -162,4 +163,5 @@ by a horizontal rule.
 [t8]:https://github.com/infews/keydown
 [t9]:http://www.slidify.org
 [t10]:http://slidewiki.aksw.org
+[t11]:https://github.com/razor-x/jekyll-and-deck.js
 [demo]:http://imakewebthings.github.com/deck.js/
