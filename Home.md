@@ -68,7 +68,7 @@ The deck.js package has the following transition styles included: Fade, Vertical
 by a horizontal rule.
 * [deck.narrator.js][e23] by [klamping][g26]: Adds the ability to have an audio narration track to your slides. More details in the [blog post about it](http://html5hacks.com/blog/2013/06/17/add-narration-to-your-slide-deck-with-html5-audio/).
 * [deck-jade][e24] by [epower][g27]: a deck.js boilerplate slide set with a bower install file for dependencies.
-* [deck-js-panorama][e25] by [braandl][g28]: a deck.js extension to easily create a panoramic background.
+* [deck-js-panorama][e26] by [braandl][g29]: a deck.js extension to easily create a panoramic background.
 ## Tools
 
 * [deckem][t1] by [DamonOehlman][g6]: [Jade][l2] templating for deck.js.
@@ -116,6 +116,7 @@ by a horizontal rule.
 [e23]:https://github.com/klamping/deck.narrator.js
 [e24]:https://github.com/epower/deck-jade
 [e25]:https://github.com/twitwi/deck.js
+[e26]:https://github.com/braandl/deck-js-panorama
 
 [g1]:https://github.com/iros
 [g2]:https://github.com/seppo0010
@@ -145,6 +146,7 @@ by a horizontal rule.
 [g26]:https://github.com/klamping
 [g27]:https://github.com/epower
 [g28]:https://github.com/twitwi
+[g29]:https://github.com/braandl
 
 [l1]:http://codemirror.net/
 [l2]:http://jade-lang.com/
